@@ -1,0 +1,8 @@
+{"timestamp":"2026-11-26 12:29:50.365 -05:00","level":"info","msg":"init started","caller":"ltagent/init.go:61"}
+{"timestamp":"2026-11-26 12:29:50.367 -05:00","level":"error","msg":"Failed to get server version","caller":"api/agent.go:396","error":"failed to get server version: Get \"http://localhost:8065\": dial tcp 127.0.0.1:8065: connect: connection refused"}
+{"timestamp":"2026-11-26 12:30:03.305 -05:00","level":"info","msg":"init started","caller":"ltagent/init.go:61"}
+{"timestamp":"2026-11-26 12:30:03.306 -05:00","level":"info","msg":"random seed value is: 1795714203","caller":"ltagent/init.go:102"}
+{"timestamp":"2026-11-26 12:33:38.264 -05:00","level":"info","msg":"init started","caller":"ltagent/init.go:61"}
+{"timestamp":"2026-11-26 12:33:38.266 -05:00","level":"info","msg":"random seed value is: 1795714418","caller":"ltagent/init.go:102"}
+{"timestamp":"2026-12-01 09:22:47.779 -05:00","level":"info","msg":"init started","caller":"ltagent/init.go:61"}
+{"timestamp":"2026-12-01 09:22:47.783 -05:00","level":"info","msg":"random seed value is: 1796134967","caller":"ltagent/init.go:102"}
